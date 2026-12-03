@@ -4,6 +4,24 @@
  */
 
 /**
+ * Conversões otimizadas do Google Ads: entrega o e-mail e o telefone do lead
+ * para o Google cruzar com quem clicou no anúncio. Precisa rodar ANTES da conversão.
+ */
+export function setEnhancedConversionData({ email, telefone }: { email?: string; telefone?: string }) {
+  if (typeof window === "undefined" || typeof (window as any).gtag !== "function") return;
+  const userData: Record<string, string> = {};
+  if (email) userData.email = email.trim().toLowerCase();
+  if (telefone) {
+    let digits = telefone.replace(/\D/g, "");
+    if (digits.length >= 10 && !digits.startsWith("55")) digits = "55" + digits;
+    if (digits.length >= 12) userData.phone_number = "+" + digits;
+  }
+  if (Object.keys(userData).length > 0) {
+    (window as any).gtag("set", "user_data", userData);
+  }
+}
+
+/**
  * Dispara evento de conversão de lead (apenas após sucesso do formulário)
  * Send_to: YmFPCPGN5c8cEM2sxZxE (Conversão - Mora Care)
  */
@@ -42,7 +60,8 @@ export function trackFacebookLead() {
  * Dispara conversão de lead (Google Ads + Facebook Pixel)
  * Use apenas após sucesso comprovado do formulário
  */
-export function trackLeadSuccess() {
+export function trackLeadSuccess(lead?: { email?: string; telefone?: string }) {
+  if (lead) setEnhancedConversionData(lead);
   trackLeadConversion();
   trackFacebookLead();
 }

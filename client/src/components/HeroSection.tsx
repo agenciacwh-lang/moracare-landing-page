@@ -70,7 +70,7 @@ export default function HeroSection() {
       // Dispara conversão APENAS uma vez após sucesso comprovado
       if (!conversionTracked.current) {
         conversionTracked.current = true;
-        trackLeadSuccess();
+        trackLeadSuccess(step1Payload.current ?? undefined);
       }
       navigate("/obrigado");
     },

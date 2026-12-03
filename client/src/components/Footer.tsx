@@ -4,7 +4,7 @@ import { Link } from "wouter";
 import { trackWhatsAppClick } from "@/lib/gtag-tracking";
 
 const socialLinks = [
-  { icon: Instagram, label: "Instagram", href: "https://www.instagram.com/moracare.saude/" },
+  { icon: Instagram, label: "Instagram", href: "https://www.instagram.com/_morastar" },
   { icon: Facebook,  label: "Facebook",  href: "https://www.facebook.com/KPLEMCorretora" },
 ];
 
@@ -42,11 +42,11 @@ export default function Footer() {
                 Mora <span style={{ color: "#83d6d3" }}>Care</span>
               </span>
             </a>
-            <p className="text-sm font-semibold mb-1" style={{ color: "#ffffff" }}>
-              Moracare Saúde e Benefícios
+            <p className="text-sm mb-1" style={{ color: "rgba(255,255,255,0.45)" }}>
+              69.398.877/0001-89
             </p>
-            <p className="text-xs mb-5" style={{ color: "rgba(255,255,255,0.45)" }}>
-              CNPJ: 57.047.541/0001-92
+            <p className="text-base font-semibold mb-5" style={{ color: "#ffffff" }}>
+              Nexcare LTDA
             </p>
             <p className="text-sm leading-relaxed mb-6 max-w-sm" style={{ color: "rgba(255,255,255,0.70)" }}>
               Consultoria gratuita e imparcial para planos de saúde em Curitiba
@@ -131,23 +131,23 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:contato@Moracare.com.br"
+                  href="mailto:contato@morastar.com.br"
                   className="flex items-start gap-3 text-sm transition-colors duration-200"
                   style={{ color: "rgba(255,255,255,0.65)" }}
                   onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "#83d6d3")}
                   onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "rgba(255,255,255,0.65)")}
                 >
                   <Mail className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: "#83d6d3" }} />
-                  contato@Moracare.com.br
+                  contato@morastar.com.br
                 </a>
               </li>
               <li>
                 <div className="flex items-start gap-3 text-sm" style={{ color: "rgba(255,255,255,0.65)" }}>
                   <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: "#83d6d3" }} />
                   <span>
-                    Rua Grécia, 128 – Loja 5<br />
-                    Centro - Fazenda Rio Grande – PR<br />
-                    CEP 83823-016
+                    Rua Jequitibá, 789, 3º Andar - Sala 01<br />
+                    Centro, Fazenda Rio Grande - PR<br />
+                    CEP 83823-004
                   </span>
                 </div>
               </li>
@@ -183,7 +183,7 @@ export default function Footer() {
           </div>
           <div className="flex flex-col md:flex-row items-center justify-between gap-3">
             <p className="text-xs text-center md:text-left" style={{ color: "rgba(255,255,255,0.40)" }}>
-              © {currentYear} KPLEM CORRETORA DE SEGUROS LTDA — CNPJ 57.047.541/0001-92. Todos os direitos reservados.
+              © {currentYear} Nexcare LTDA — CNPJ 69.398.877/0001-89. Todos os direitos reservados.
             </p>
             <div className="flex items-center gap-5">
               {legalLinks.map((link) => (

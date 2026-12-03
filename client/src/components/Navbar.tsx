@@ -24,11 +24,17 @@ export default function Navbar() {
           {/* Logo */}
           <a href="#" className="flex items-center gap-1.5">
             <img
-              src="/moracare-logo.jpeg"
-              alt="MoraCare Saúde e Benefícios"
-              className="h-14 md:h-16 w-auto object-contain rounded"
-              style={{ filter: "brightness(1.05) drop-shadow(0 1px 3px rgba(0,0,0,0.20))" }}
+              src="/morastar-logo.png"
+              alt="MoraStar Assessoria Empresarial"
+              className="h-[72px] md:h-[88px] w-auto object-contain bg-white rounded-[10px] px-2.5 py-1"
+              style={{ filter: "drop-shadow(0 1px 3px rgba(0,0,0,0.20))" }}
             />
+            <div className="hidden xl:flex flex-col leading-tight ml-3 mr-5 text-white">
+              <span className="text-base font-semibold">Nexcare LTDA</span>
+              <span className="text-sm" style={{ color: "rgba(255,255,255,0.75)" }}>
+                CNPJ 69.398.877/0001-89
+              </span>
+            </div>
           </a>
 
           {/* Links desktop */}

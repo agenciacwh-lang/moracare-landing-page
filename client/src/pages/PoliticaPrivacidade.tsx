@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 
 const WA_LINK = "https://wa.me/5541991916738";
-const EMAIL = "contato@Moracare.com.br";
+const EMAIL = "contato@morastar.com.br";
 
 type Block =
   | { type: "p"; text: ReactNode }
@@ -23,16 +23,16 @@ const sections: Section[] = [
         type: "ul",
         items: [
           <>
-            <strong>Razão / Nome empresarial:</strong> Moracare Saúde e Benefícios (KPLEM Corretora)
+            <strong>Razão / Nome empresarial:</strong> Nexcare LTDA
           </>,
           <>
-            <strong>CNPJ:</strong> 57.047.541/0001-92
+            <strong>CNPJ:</strong> 69.398.877/0001-89
           </>,
           <>
             <strong>Registro SUSEP:</strong> nº 251170551
           </>,
           <>
-            <strong>Endereço:</strong> Rua Grécia, 128 – Loja 5, Centro – Fazenda Rio Grande – PR, CEP 83823-016
+            <strong>Endereço:</strong> Rua Jequitibá, 789, 3º Andar - Sala 01, Centro, Fazenda Rio Grande - PR, 83823-004
           </>,
           <>
             <strong>E-mail de contato:</strong>{" "}
@@ -300,7 +300,7 @@ const sections: Section[] = [
             <br />
             WhatsApp: (41) 99191-6738
             <br />
-            Endereço: Rua Grécia, 128 – Loja 5, Centro – Fazenda Rio Grande – PR, CEP 83823-016
+            Endereço: Rua Jequitibá, 789, 3º Andar - Sala 01, Centro, Fazenda Rio Grande - PR, 83823-004
           </>
         ),
       },

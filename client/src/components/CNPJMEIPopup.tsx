@@ -8,7 +8,10 @@ export function CNPJMEIPopup() {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
-    // Mostrar popup após 3 segundos de carregamento
+    // Popup desativado (igual à versão no ar da MoraStar).
+    // Para reativar, troque `false` por `true`: ele abre 3 segundos após a página carregar.
+    const POPUP_ATIVO = false;
+    if (!POPUP_ATIVO) return;
     const timer = setTimeout(() => {
       setIsOpen(true);
     }, 3000);

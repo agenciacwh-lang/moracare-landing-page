@@ -117,7 +117,7 @@ export default function ThankYou() {
 
           {/* Rodapé discreto */}
           <p className="text-center text-xs mt-6" style={{ color: "rgba(255,255,255,0.65)" }}>
-            Moracare Saúde e Benefícios · CNPJ 57.047.541/0001-92
+            Nexcare LTDA · CNPJ 69.398.877/0001-89
           </p>
         </div>
       </main>
