@@ -78,7 +78,7 @@ export default function BenefitsSection() {
         {/* Cabeçalho da seção */}
         <div className="text-center mb-14">
           <div className="badge-blue inline-flex mb-4">
-            Por que escolher a Mora Care
+            Por que escolher a Mora Star
           </div>
           <h2
             className="font-serif text-3xl md:text-4xl xl:text-5xl font-extrabold mb-5"

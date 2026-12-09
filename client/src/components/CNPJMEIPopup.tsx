@@ -149,7 +149,7 @@ export function CNPJMEIPopup() {
               <Users className="w-4 h-4 text-blue-600 flex-shrink-0" />
               <div>
                 <p className="font-semibold text-gray-900 text-xs">+500 famílias economizaram</p>
-                <p className="text-xs text-gray-600">com a Mora Care</p>
+                <p className="text-xs text-gray-600">com a Mora Star</p>
               </div>
             </div>
 

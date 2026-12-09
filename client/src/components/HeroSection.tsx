@@ -381,7 +381,7 @@ export default function HeroSection() {
                 ))}
               </div>
               <p className="text-xs" style={{ color: "#c8e4f5" }}>
-                <strong style={{ color: "#ffffff" }}>+500 famílias</strong> já economizaram com a Mora Care
+                <strong style={{ color: "#ffffff" }}>+500 famílias</strong> já economizaram com a Mora Star
               </p>
             </div>
           </div>

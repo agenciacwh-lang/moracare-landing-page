@@ -22,10 +22,10 @@ export default function ThankYou() {
       <header className="w-full px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <img
-            src="/moracare-logo.jpeg"
-            alt="MoraCare Saúde e Benefícios"
-            className="h-10 w-auto object-contain rounded"
-            style={{ filter: "brightness(1.05) drop-shadow(0 1px 3px rgba(0,0,0,0.20))" }}
+            src="/morastar-logo.png"
+            alt="Mora Star"
+            className="h-12 w-auto object-contain bg-white rounded-lg px-2 py-0.5"
+            style={{ filter: "drop-shadow(0 1px 3px rgba(0,0,0,0.20))" }}
           />
         </div>
         <a
@@ -71,7 +71,7 @@ export default function ThankYou() {
               Sua cotação gratuita está sendo preparada.
             </p>
             <p className="text-base mb-8" style={{ color: "#475569" }}>
-              Um consultor da Mora Care vai entrar em contato com você em até{" "}
+              Um consultor da Mora Star vai entrar em contato com você em até{" "}
               <strong style={{ color: "#1e293b" }}>5 minutos</strong> com as melhores
               opções para o seu perfil.
             </p>
@@ -117,7 +117,7 @@ export default function ThankYou() {
 
           {/* Rodapé discreto */}
           <p className="text-center text-xs mt-6" style={{ color: "rgba(255,255,255,0.65)" }}>
-            Nexcare LTDA · CNPJ 69.398.877/0001-89
+            Mora Star · Registro SUSEP nº 251170551
           </p>
         </div>
       </main>

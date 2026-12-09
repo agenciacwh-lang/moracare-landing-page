@@ -29,14 +29,14 @@ const sections: Section[] = [
     blocks: [
       {
         type: "p",
-        text: "A Mora Care disponibiliza um site de captação de leads e consultoria para planos de saúde, cuja finalidade é conectar interessados a corretores de seguros autorizados, que apresentarão cotações e opções de planos das operadoras parceiras.",
+        text: "A Mora Star disponibiliza um site de captação de leads e consultoria para planos de saúde, cuja finalidade é conectar interessados a corretores de seguros autorizados, que apresentarão cotações e opções de planos das operadoras parceiras.",
       },
       {
         type: "p",
         text: (
           <>
             <strong>
-              Isenção de responsabilidade — a Mora Care NÃO é uma operadora de planos de saúde.
+              Isenção de responsabilidade — a Mora Star NÃO é uma operadora de planos de saúde.
             </strong>{" "}
             Não somos seguradora, administradora de benefícios nem prestadora de serviços de
             assistência à saúde. Atuamos exclusivamente como um canal independente e autorizado de
@@ -100,7 +100,7 @@ const sections: Section[] = [
         text: (
           <>
             Ao enviar seus dados por meio deste site, você <strong>autoriza expressamente</strong> que
-            a Mora Care e os corretores autorizados entrem em contato pelos canais informados
+            a Mora Star e os corretores autorizados entrem em contato pelos canais informados
             (telefone, WhatsApp e e-mail) para apresentar cotações e prestar atendimento relacionado
             ao seu interesse em planos de saúde.
           </>
@@ -117,7 +117,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "p",
-        text: "Todo o conteúdo deste site — incluindo textos, layout, marca, logotipos, imagens e demais elementos visuais de titularidade da Mora Care — é protegido por lei e não pode ser copiado, reproduzido, distribuído ou utilizado sem autorização prévia e por escrito, ressalvadas as marcas de terceiros, que pertencem a seus respectivos titulares.",
+        text: "Todo o conteúdo deste site — incluindo textos, layout, marca, logotipos, imagens e demais elementos visuais de titularidade da Mora Star — é protegido por lei e não pode ser copiado, reproduzido, distribuído ou utilizado sem autorização prévia e por escrito, ressalvadas as marcas de terceiros, que pertencem a seus respectivos titulares.",
       },
     ],
   },
@@ -126,7 +126,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "p",
-        text: "Este site pode conter links ou integrações com serviços de terceiros (como WhatsApp, redes sociais e plataformas das operadoras). A Mora Care não se responsabiliza pelo conteúdo, pelas políticas ou pelas práticas desses terceiros, sendo recomendável a leitura dos respectivos termos e políticas.",
+        text: "Este site pode conter links ou integrações com serviços de terceiros (como WhatsApp, redes sociais e plataformas das operadoras). A Mora Star não se responsabiliza pelo conteúdo, pelas políticas ou pelas práticas desses terceiros, sendo recomendável a leitura dos respectivos termos e políticas.",
       },
     ],
   },
@@ -135,11 +135,11 @@ const sections: Section[] = [
     blocks: [
       {
         type: "p",
-        text: "A Mora Care empenha-se para manter as informações do site corretas e atualizadas, mas não garante que estejam livres de erros ou interrupções.",
+        text: "A Mora Star empenha-se para manter as informações do site corretas e atualizadas, mas não garante que estejam livres de erros ou interrupções.",
       },
       {
         type: "p",
-        text: "Na máxima extensão permitida pela legislação, a Mora Care não se responsabiliza por:",
+        text: "Na máxima extensão permitida pela legislação, a Mora Star não se responsabiliza por:",
       },
       {
         type: "ul",
@@ -174,7 +174,7 @@ const sections: Section[] = [
     blocks: [
       {
         type: "p",
-        text: "A Mora Care poderá alterar estes Termos de Uso a qualquer momento, visando adequá-los a mudanças legais ou operacionais. A versão atualizada será sempre publicada nesta página, com a respectiva data de atualização. O uso continuado do site após as alterações representa a aceitação dos novos termos.",
+        text: "A Mora Star poderá alterar estes Termos de Uso a qualquer momento, visando adequá-los a mudanças legais ou operacionais. A versão atualizada será sempre publicada nesta página, com a respectiva data de atualização. O uso continuado do site após as alterações representa a aceitação dos novos termos.",
       },
     ],
   },
@@ -195,7 +195,7 @@ const sections: Section[] = [
         type: "p",
         text: (
           <>
-            <strong>Moracare Saúde e Benefícios</strong>
+            <strong>Mora Star</strong>
             <br />
             E-mail:{" "}
             <a href={`mailto:${EMAIL}`} style={{ color: "#4a87b9" }}>
@@ -230,10 +230,10 @@ export default function TermosUso() {
         <div className="container flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
             <img
-              src="/moracare-logo.jpeg"
-              alt="MoraCare Saúde e Benefícios"
-              className="h-10 w-auto object-contain rounded"
-              style={{ filter: "brightness(1.05) drop-shadow(0 1px 3px rgba(0,0,0,0.20))" }}
+              src="/morastar-logo.png"
+              alt="Mora Star"
+              className="h-12 w-auto object-contain bg-white rounded-lg px-2 py-0.5"
+              style={{ filter: "drop-shadow(0 1px 3px rgba(0,0,0,0.20))" }}
             />
           </Link>
           <Link
@@ -268,7 +268,7 @@ export default function TermosUso() {
           </p>
 
           <p className="text-base leading-relaxed mb-8" style={{ color: "#334155" }}>
-            Bem-vindo(a) ao site da <strong>Mora Care</strong>. Estes Termos de Uso regem o acesso e a
+            Bem-vindo(a) ao site da <strong>Mora Star</strong>. Estes Termos de Uso regem o acesso e a
             utilização deste site e dos serviços de captação e consultoria aqui oferecidos. Ao navegar,
             preencher formulários ou responder ao nosso quiz, você declara ter lido, compreendido e
             aceito integralmente as condições abaixo.

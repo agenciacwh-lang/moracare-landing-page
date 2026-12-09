@@ -39,15 +39,9 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <a href="#" className="inline-block mb-4">
               <span className="font-serif text-2xl font-bold" style={{ color: "#ffffff" }}>
-                Mora <span style={{ color: "#83d6d3" }}>Care</span>
+                Mora <span style={{ color: "#83d6d3" }}>Star</span>
               </span>
             </a>
-            <p className="text-sm mb-1" style={{ color: "rgba(255,255,255,0.45)" }}>
-              69.398.877/0001-89
-            </p>
-            <p className="text-base font-semibold mb-5" style={{ color: "#ffffff" }}>
-              Nexcare LTDA
-            </p>
             <p className="text-sm leading-relaxed mb-6 max-w-sm" style={{ color: "rgba(255,255,255,0.70)" }}>
               Consultoria gratuita e imparcial para planos de saúde em Curitiba
               e Região Metropolitana. Encontramos o plano perfeito para o seu
@@ -171,7 +165,7 @@ export default function Footer() {
               className="text-[11px] leading-relaxed text-center md:text-left"
               style={{ color: "rgba(255,255,255,0.38)" }}
             >
-              A Mora Care esclarece que não somos a operadora oficial, mas sim uma página de captação
+              A Mora Star esclarece que não somos a operadora oficial, mas sim uma página de captação
               gerida por corretores de planos de saúde independentes e autorizados.
             </p>
             <p
@@ -183,7 +177,7 @@ export default function Footer() {
           </div>
           <div className="flex flex-col md:flex-row items-center justify-between gap-3">
             <p className="text-xs text-center md:text-left" style={{ color: "rgba(255,255,255,0.40)" }}>
-              © {currentYear} Nexcare LTDA — CNPJ 69.398.877/0001-89. Todos os direitos reservados.
+              © {currentYear} Mora Star. Todos os direitos reservados.
             </p>
             <div className="flex items-center gap-5">
               {legalLinks.map((link) => (
@@ -200,7 +194,7 @@ export default function Footer() {
               ))}
             </div>
             <p className="text-xs flex items-center gap-1" style={{ color: "rgba(255,255,255,0.30)" }}>
-              Feito com <Heart className="w-3 h-3 fill-current" style={{ color: "#abba3b" }} /> pela Mora Care
+              Feito com <Heart className="w-3 h-3 fill-current" style={{ color: "#abba3b" }} /> pela Mora Star
             </p>
           </div>
         </div>

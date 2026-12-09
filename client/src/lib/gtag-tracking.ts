@@ -23,7 +23,7 @@ export function setEnhancedConversionData({ email, telefone }: { email?: string;
 
 /**
  * Dispara evento de conversão de lead (apenas após sucesso do formulário)
- * Send_to: YmFPCPGN5c8cEM2sxZxE (Conversão - Mora Care)
+ * Send_to: YmFPCPGN5c8cEM2sxZxE (Conversão - Mora Star)
  */
 export function trackLeadConversion() {
   if (typeof window !== "undefined" && typeof (window as any).gtag === "function") {

@@ -57,7 +57,7 @@ const sections: Section[] = [
         type: "p",
         text: (
           <>
-            A Mora Care <strong>NÃO é uma operadora de planos de saúde</strong>, seguradora ou
+            A Mora Star <strong>NÃO é uma operadora de planos de saúde</strong>, seguradora ou
             administradora de benefícios.
           </>
         ),
@@ -291,7 +291,7 @@ const sections: Section[] = [
         type: "p",
         text: (
           <>
-            <strong>Moracare Saúde e Benefícios</strong>
+            <strong>Mora Star</strong>
             <br />
             E-mail:{" "}
             <a href={`mailto:${EMAIL}`} style={{ color: "#4a87b9" }}>
@@ -323,10 +323,10 @@ export default function PoliticaPrivacidade() {
         <div className="container flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
             <img
-              src="/moracare-logo.jpeg"
-              alt="MoraCare Saúde e Benefícios"
-              className="h-10 w-auto object-contain rounded"
-              style={{ filter: "brightness(1.05) drop-shadow(0 1px 3px rgba(0,0,0,0.20))" }}
+              src="/morastar-logo.png"
+              alt="Mora Star"
+              className="h-12 w-auto object-contain bg-white rounded-lg px-2 py-0.5"
+              style={{ filter: "drop-shadow(0 1px 3px rgba(0,0,0,0.20))" }}
             />
           </Link>
           <Link
@@ -361,7 +361,7 @@ export default function PoliticaPrivacidade() {
           </p>
 
           <p className="text-base leading-relaxed mb-4" style={{ color: "#334155" }}>
-            A sua privacidade é prioridade para a <strong>Moracare Saúde e Benefícios</strong>. Esta
+            A sua privacidade é prioridade para a <strong>Mora Star</strong>. Esta
             Política descreve como coletamos, utilizamos, armazenamos, compartilhamos e protegemos os
             dados pessoais fornecidos por você ao utilizar este site, em total conformidade com a Lei
             nº 13.709/2018 — Lei Geral de Proteção de Dados Pessoais (LGPD).

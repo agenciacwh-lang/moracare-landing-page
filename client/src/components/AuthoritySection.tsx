@@ -70,14 +70,14 @@ export default function AuthoritySection() {
         {/* ── Cabeçalho ── */}
         <div className="max-w-3xl mx-auto text-center mb-16">
           <div className="badge-green inline-flex mb-5">
-            Por que a Mora Care
+            Por que a Mora Star
           </div>
           <h2 className="font-serif text-3xl md:text-4xl xl:text-5xl font-bold mb-6 leading-tight" style={{ color: "#ffffff" }}>
             Muito além de corretores, somos seus{" "}
             <span style={{ color: "#83d6d3" }}>consultores de saúde</span>
           </h2>
           <p className="text-base md:text-lg leading-relaxed" style={{ color: "#e2f0fb" }}>
-            A Mora Care atua de forma independente para garantir que você faça a
+            A Mora Star atua de forma independente para garantir que você faça a
             escolha certa, com transparência e segurança. Esqueça a burocracia:
             nosso compromisso é entregar a solução mais eficiente para o seu
             perfil, com sistemas personalizados e um pós-venda próximo que nunca
